@@ -1,7 +1,16 @@
 {
-  "ward_status": "🟢 WARD_CLEAR (0 ca cách ly nghiêm trọng)",
-  "isolated_count": 0,
-  "isolated_patients": [],
+  "ward_status": "🔴 ISOLATING_1_CASES",
+  "isolated_count": 1,
+  "isolated_patients": [
+    {
+      "repo": "ecosystem-explorer",
+      "severity": "CRITICAL",
+      "symptoms": [
+        "CI failure detected by Atlas v3.1"
+      ],
+      "rework_prescription": "Inspect failing workflow logs, fix drift/syntax/secrets, and re-run `pilot` conveyor."
+    }
+  ],
   "rework_advisories_count": 4,
   "rework_advisories": [
     "retina: retina_lifecycle.yml: uses `git pull --rebase` (risk of JSON merge conflicts; prefer fast-forward reset).",
@@ -10,8 +19,8 @@
     "retina: Missing .gitignore."
   ],
   "contract": "bodhi.quarantine.v2",
-  "epoch": 2,
-  "timestamp": 1798548646,
-  "updated_utc": "2026-12-29 12:50 UTC",
-  "quantum_cid": "27e41f0b086442b93ae61fe1b80231bee0411fc56f41fd930e176107eb384e5c1587fce3e6cf9c4799f009a1b5825a14f0242f09f69d681102e682f0c2b73d3c"
+  "epoch": 3,
+  "timestamp": 1798582631,
+  "updated_utc": "2026-12-29 22:17 UTC",
+  "quantum_cid": "798f5b4af24fe7ca3c721b2ce2aaf8cf75c9fdd330738725cae8f6bfe1cc0d8d5192839d337614888d947a215496feb4651d801d3bb07be40af7c34926cf0f3c"
 }
