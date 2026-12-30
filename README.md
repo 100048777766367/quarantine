@@ -1,6 +1,6 @@
 # 🚧 BODHI QUARANTINE v2.0 — PHÂN KHU CÁCH LY & HỒ SƠ PHẪU THUẬT REWORK
 
-> **Hợp đồng:** `bodhi.quarantine.v2` | **Kỷ nguyên:** `#4` | **Cập nhật:** `2026-12-30 06:53 UTC`
+> **Hợp đồng:** `bodhi.quarantine.v2` | **Kỷ nguyên:** `#5` | **Cập nhật:** `2026-12-30 16:19 UTC`
 > **Trạng thái phòng cách ly:** **🟢 WARD_CLEAR (0 ca cách ly nghiêm trọng)** | **Khuyến nghị Rework:** `4`
 
 ### Danh Sách Khuyến Nghị Chỉnh Sửa (Rework Advisories)
