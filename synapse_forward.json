@@ -1,9 +1,9 @@
 {
     "contract": "bodhi.quarantine.v2",
     "identity": "100048777766367/quarantine",
-    "epoch": 10,
-    "timestamp": 1798808308,
+    "epoch": 11,
+    "timestamp": 1798842101,
     "ward_status": "🔴 ISOLATING_1_CASES",
     "isolated_count": 1,
-    "cid": "c83bdcbf06f82c3771e9caae2b99c28a0e7cea378c0d82397094b4301f3a849b9e47123660f17844bfe91fd3a82a32ceef39d266aae2dca265525709d3b9819d"
+    "cid": "45d7bf425400a35e4a9909aa5117cb40de619367f7b54d73952d17277ddd022b23c0019c1add46f244278123b1fbb10480f1f6af37568bceafdbaf2c853508ee"
 }
