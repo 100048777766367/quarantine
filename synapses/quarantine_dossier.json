@@ -1,7 +1,15 @@
 {
-  "ward_status": "🔴 ISOLATING_1_CASES",
-  "isolated_count": 1,
+  "ward_status": "🔴 ISOLATING_2_CASES",
+  "isolated_count": 2,
   "isolated_patients": [
+    {
+      "repo": "ecosystem-explorer",
+      "severity": "CRITICAL",
+      "symptoms": [
+        "CI failure detected by Atlas v3.1"
+      ],
+      "rework_prescription": "Inspect failing workflow logs, fix drift/syntax/secrets, and re-run `pilot` conveyor."
+    },
     {
       "repo": "nexus-lottery",
       "severity": "WARNING",
@@ -19,8 +27,8 @@
     "retina: Missing .gitignore."
   ],
   "contract": "bodhi.quarantine.v2",
-  "epoch": 8,
-  "timestamp": 1798734764,
-  "updated_utc": "2026-12-31 16:32 UTC",
-  "quantum_cid": "9077c5861ce5a83bb38b8441a046d0e3c2c4de185daa561d2538a7b539a228efaccf075d755f150a78beb2dc908fc1475e761c87d89de86d27e305ef9157aef1"
+  "epoch": 9,
+  "timestamp": 1798766895,
+  "updated_utc": "2027-01-01 01:28 UTC",
+  "quantum_cid": "5bb0bf793de190fd7d36499917ade9ec14b99a563e21bf80320fd2e559d21797c73ccc58da0c95c852e1f873d9b9b65ca76b86feb316c958d18bc7442f5dd820"
 }
