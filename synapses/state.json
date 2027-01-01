@@ -1,8 +1,8 @@
 {
-    "generation_epoch": 9,
-    "last_timestamp": 1798766895,
-    "updated_utc": "2027-01-01 01:28 UTC",
-    "ward_status": "🔴 ISOLATING_2_CASES",
-    "isolated_count": 2,
-    "quantum_cid": "5bb0bf793de190fd7d36499917ade9ec14b99a563e21bf80320fd2e559d21797c73ccc58da0c95c852e1f873d9b9b65ca76b86feb316c958d18bc7442f5dd820"
+    "generation_epoch": 10,
+    "last_timestamp": 1798808308,
+    "updated_utc": "2027-01-01 12:58 UTC",
+    "ward_status": "🔴 ISOLATING_1_CASES",
+    "isolated_count": 1,
+    "quantum_cid": "c83bdcbf06f82c3771e9caae2b99c28a0e7cea378c0d82397094b4301f3a849b9e47123660f17844bfe91fd3a82a32ceef39d266aae2dca265525709d3b9819d"
 }
