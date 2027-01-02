@@ -1,16 +1,7 @@
 {
-  "ward_status": "🔴 ISOLATING_1_CASES",
-  "isolated_count": 1,
-  "isolated_patients": [
-    {
-      "repo": "nexus-lottery",
-      "severity": "WARNING",
-      "symptoms": [
-        "Ghost node (>72h silent) detected by Atlas v3.1"
-      ],
-      "rework_prescription": "Inspect failing workflow logs, fix drift/syntax/secrets, and re-run `pilot` conveyor."
-    }
-  ],
+  "ward_status": "🟢 WARD_CLEAR (0 ca cách ly nghiêm trọng)",
+  "isolated_count": 0,
+  "isolated_patients": [],
   "rework_advisories_count": 4,
   "rework_advisories": [
     "retina: retina_lifecycle.yml: uses `git pull --rebase` (risk of JSON merge conflicts; prefer fast-forward reset).",
@@ -19,8 +10,8 @@
     "retina: Missing .gitignore."
   ],
   "contract": "bodhi.quarantine.v2",
-  "epoch": 11,
-  "timestamp": 1798842101,
-  "updated_utc": "2027-01-01 22:21 UTC",
-  "quantum_cid": "45d7bf425400a35e4a9909aa5117cb40de619367f7b54d73952d17277ddd022b23c0019c1add46f244278123b1fbb10480f1f6af37568bceafdbaf2c853508ee"
+  "epoch": 12,
+  "timestamp": 1798872626,
+  "updated_utc": "2027-01-02 06:50 UTC",
+  "quantum_cid": "186fb3cf1616e9048e4dd6b097f10ae45b39c53b823b3712ebd02620f58c88e060d51e3880a9ed778fef4624c3e31799d4194537a0f649c6e8f6541e18d68424"
 }
